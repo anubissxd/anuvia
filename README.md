@@ -45,11 +45,8 @@ Uygulamalar sayfası aynı düzeni programlar için sunar: Office, Adobe, Discor
 
 ### Modlar
 
-<img src="tanitim/paketler.webp" alt="Anubis'in Paketleri sayfası">
-
 - **Atölye:** Abone olunan Steam Atölyesi öğeleri, oyuna göre ayrılmış.
 - **Mod Paketleri:** Modrinth ve CurseForge profilleri ile Steam koleksiyonları.
-- **Anubis'in Paketleri:** Medieval Fantasy ve Cobblemon. Paket seçilir, kurulacağı yer belirlenir, kurulumu ve güncellemeyi Anuvia yapar.
 
 ### Fırsatlar
 
