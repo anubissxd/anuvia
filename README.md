@@ -28,11 +28,11 @@ Anuvia, Windows için bir oyun başlatıcısıdır. Bilgisayardaki oyunları ve 
 
 ## Özellikler
 
-### Kütüphane
+### Uygulamalar
 
-Kurulu oyunlar kapaklarıyla listelenir; seçilen oyunun görseli, logosu, toplam süresi ve ortalama FPS değeri öne çıkar. Mağaza hesaplarında bulunan ama kurulu olmayan oyunlar ayrı bölümde durur. Oyunlar favorilere eklenebilir, gizlenebilir ve aranabilir. Aynı oyun birden fazla mağazada varsa hangisinden açılacağı seçilir.
+Oyunlar, uygulamalar ve başlatıcılar tek sayfada, kapaklarıyla listelenir; seçilen oyunun görseli, logosu, toplam süresi ve ortalama FPS değeri öne çıkar. Mağaza hesaplarında bulunan ama kurulu olmayan oyunlar ayrı bölümde durur. Oyunlar favorilere eklenebilir, gizlenebilir ve aranabilir. Aynı oyun birden fazla mağazada varsa hangisinden açılacağı seçilir.
 
-Uygulamalar sayfası aynı düzeni programlar için sunar: Office, Adobe, Discord, Spotify ve benzerleri.
+Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve sıralanır (Alfabetik, Favoriler önce, Son açılanlar, En çok oynananlar). Office, Adobe, Discord ve Spotify gibi programlar da bu listededir. Mağaza başlatıcıları buradan açılır, indirilir ve kaldırılır.
 
 ### Oyun içi göstergeler
 
@@ -46,7 +46,7 @@ Uygulamalar sayfası aynı düzeni programlar için sunar: Office, Adobe, Discor
 ### Modlar
 
 - **Atölye:** Abone olunan Steam Atölyesi öğeleri, oyuna göre ayrılmış.
-- **Mod Paketleri:** Modrinth ve CurseForge profilleri ile Steam koleksiyonları.
+- **Mod Paketleri:** AnuPacks, Modrinth ve CurseForge paketleri ile Steam koleksiyonları.
 
 ### Fırsatlar
 
@@ -54,19 +54,13 @@ Uygulamalar sayfası aynı düzeni programlar için sunar: Office, Adobe, Discor
 
 Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek listesi tek sayfada bulunur. Fiyatların yanında Merkez Bankası kuruyla hesaplanmış Türk lirası karşılığı yazar. İstek listesindeki bir oyun indirime girince bildirim gelir.
 
-### Başlatıcılar
-
-<img src="tanitim/baslaticilar.webp" alt="Başlatıcılar sayfası">
-
-Mağaza başlatıcıları tek yerden açılır, indirilir ve kaldırılır.
-
 ### Diğer sayfalar
 
 | Bölüm | İçerik |
 |---|---|
-| Ses | Çalan şarkı, medya tuşları ve her uygulama için ayrı ses düzeyi |
-| Donanım | İşlemci, ekran kartı, bellek ve disk bilgisi; hız testleri, disk ve pil sağlığı |
-| Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; desteklenen cihazlarda şarj düzeyi ve düşük şarj uyarısı |
+| Medya | Çalan şarkı, medya tuşları ve her uygulama için ayrı ses düzeyi |
+| Cihazlar: Bilgisayar | İşlemci, ekran kartı, bellek ve disk bilgisi; hız testleri, disk ve pil sağlığı |
+| Cihazlar: Bağlı Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; desteklenen cihazlarda şarj düzeyi ve düşük şarj uyarısı |
 | Discord durumu | Oynanan oyunu profilde gösterir. Valorant, League of Legends, Roblox ve Minecraft için ayrıntı ekler |
 | Tepsi paneli | Fare, klavye, kulaklık ve kontrolcü şarjları ile gösterge düğmeleri. Pencere kapalıyken yaklaşık 3 MB bellek kullanır |
 
@@ -74,7 +68,7 @@ Mağaza başlatıcıları tek yerden açılır, indirilir ve kaldırılır.
 
 | Oyun mağazaları | Mod ve paket kaynakları |
 |---|---|
-| Steam, Epic Games, EA App, Ubisoft Connect, Riot Client, Xbox, GOG Galaxy, Battle.net, Rockstar Games, Amazon Games, itch.io, Humble, Roblox | Modrinth, CurseForge, Steam Atölyesi |
+| Steam, Epic Games, EA App, Ubisoft Connect, Riot Client, Xbox, GOG Galaxy, Battle.net, Rockstar Games, Amazon Games, itch.io, Humble, Roblox | AnuPacks, Modrinth, CurseForge, Steam Atölyesi |
 
 ## Kurulum
 
