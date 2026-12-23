@@ -71,7 +71,7 @@ Mağaza başlatıcıları tek yerden açılır, indirilir ve kaldırılır.
 | Donanım | İşlemci, ekran kartı, bellek ve disk bilgisi; hız testleri, disk ve pil sağlığı |
 | Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; desteklenen cihazlarda şarj düzeyi ve düşük şarj uyarısı |
 | Discord durumu | Oynanan oyunu profilde gösterir. Valorant, League of Legends, Roblox ve Minecraft için ayrıntı ekler |
-| Tepsi paneli | Cihaz şarjları ve gösterge düğmeleri. Pencere kapalıyken yaklaşık 3 MB bellek kullanır |
+| Tepsi paneli | Fare, klavye, kulaklık ve kontrolcü şarjları ile gösterge düğmeleri. Pencere kapalıyken yaklaşık 3 MB bellek kullanır |
 
 ## Desteklenen mağazalar
 
