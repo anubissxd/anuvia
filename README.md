@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/anubissxd/anuvia?label=s%C3%BCr%C3%BCm&labelColor=141112&color=a31526" alt="Son sürüm">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-a31526?labelColor=141112" alt="Windows 10 ve 11">
+  <img src="https://img.shields.io/badge/Windows-11-a31526?labelColor=141112" alt="Windows 11">
   <img src="https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e-a31526?labelColor=141112" alt="Dil: Türkçe">
 </p>
 
@@ -92,7 +92,7 @@ Mağaza başlatıcıları tek yerden açılır, indirilir ve kaldırılır.
 
 | | |
 |---|---|
-| İşletim sistemi | Windows 10 veya Windows 11, 64 bit (denemeler Windows 11'de yapılır) |
+| İşletim sistemi | Windows 11, 64 bit |
 | Ek bileşen | Microsoft Edge WebView2. Eksikse Anuvia, Microsoft'un indirme sayfasını açar |
 | Disk alanı | Yaklaşık 7 MB; kapak görselleri için ek alan |
 | İnternet | Kapaklar, fırsatlar, mod paketleri ve güncellemeler için gerekir |
