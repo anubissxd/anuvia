@@ -23,7 +23,7 @@ Anuvia, Windows için bir oyun başlatıcısıdır. Bilgisayardaki oyunları ve 
 - [Güncelleme ve kaldırma](#güncelleme-ve-kaldırma)
 - [Gizlilik ve güvenlik](#gizlilik-ve-güvenlik)
 - [Sık sorulan sorular](#sık-sorulan-sorular)
-- [Sürüm düzeni](#sürüm-düzeni)
+- [Kullanım koşulları](#kullanım-koşulları)
 - [Hata bildirimi](#hata-bildirimi)
 
 ## Özellikler
@@ -60,7 +60,7 @@ Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek lis
 |---|---|
 | Medya | Çalan şarkı, medya tuşları ve her uygulama için ayrı ses düzeyi |
 | Cihazlar: Bilgisayar | İşlemci, ekran kartı, bellek ve disk bilgisi; hız testleri, disk ve pil sağlığı |
-| Cihazlar: Bağlı Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; desteklenen cihazlarda şarj düzeyi ve düşük şarj uyarısı |
+| Cihazlar: Bağlı Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; Razer, ATK, VXE ve Bluetooth cihazların desteklenen modellerinde şarj düzeyi ve düşük şarj uyarısı |
 | Discord durumu | Oynanan oyunu profilde gösterir. Valorant, League of Legends, Roblox ve Minecraft için ayrıntı ekler |
 | Tepsi paneli | Fare, klavye, kulaklık ve kontrolcü şarjları ile gösterge düğmeleri. Pencere kapalıyken yaklaşık 3 MB bellek kullanır |
 
@@ -99,6 +99,8 @@ Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** list
 - Ayarlar, oyun süreleri ve favoriler bilgisayarda, `%APPDATA%\anuvia` klasöründe saklanır.
 - Tuş göstergesi basılan tuşları yalnız ekranda gösterir, kaydetmez.
 - FPS değeri, Windows'un olay kayıtlarından [PresentMon](https://github.com/GameTechDev/PresentMon) ile okunur. Oyunun belleğine ve dosyalarına dokunulmaz.
+- Anuvia hesap istemez, reklam göstermez ve kullanım istatistiği toplamaz.
+- Steam üzerinde değişiklik yapan özellikler kapalı gelir, açılmadan önce riski anlatılır.
 - Güncelleme dosyası kurulmadan önce SHA-512 özetiyle doğrulanır.
 
 ## Sık sorulan sorular
@@ -121,14 +123,11 @@ Anuvia, saatin yanındaki simgelere iner; süre sayma, Discord durumu ve göster
 Windows, kare bilgisini yalnız <b>Performans Günlüğü Kullanıcıları</b> grubundaki hesaplara açar. Anuvia izin verildiğinde hesabı bu gruba ekler. Değişikliğin geçerli olması için oturumun kapatılıp açılması gerekebilir.
 </details>
 
-## Sürüm düzeni
+## Kullanım koşulları
 
-| Değişiklik | Örnek |
-|---|---|
-| Düzeltme, görünüm değişikliği veya yeni özellik | 0.1.0 → 0.1.1 |
-| Bir özelliğin baştan yazılması | 0.1.4 → 0.2.0 |
+Anuvia ilk açılışta [Kullanım Koşulları](KULLANIM-KOSULLARI.md)'nın kabul edilmesini ister. Metin sonradan Ayarlar'dan da okunabilir.
 
-Bütün sürümlerin notları [Releases](https://github.com/anubissxd/anuvia/releases) sayfasındadır.
+Sürüm notları [Releases](https://github.com/anubissxd/anuvia/releases) sayfasındadır.
 
 ## Hata bildirimi
 
