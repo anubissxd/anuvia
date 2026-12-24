@@ -40,7 +40,7 @@ Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve s
 
 - **Oyun değerleri:** FPS, ping ve paket kaybı. İstenirse %1 düşük FPS, görüntü gecikmesi, işlemci, ekran kartı, bellek ve sıcaklık eklenir.
 - **Tuş göstergesi:** %60'tan %100'e klavye düzenleri ve fare. Basılan tuşlar yanar.
-- **Kontrolcü göstergesi:** Xbox ve PlayStation düzenleri. Tür, takılı kontrolcüye göre seçilir.
+- **Kontrolcü göstergesi:** Xbox ve PlayStation düzenleri. Tür, takılı kontrolcüye göre seçilir. Başka markaların DirectInput kontrolcüleri de okunur.
 - **Oyuna göre hafıza:** Her oyun kendi göstergesini ve göstergenin yerini hatırlar.
 
 ### Modlar
@@ -60,7 +60,7 @@ Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek lis
 |---|---|
 | Medya | Çalan şarkı, medya tuşları ve her uygulama için ayrı ses düzeyi |
 | Cihazlar: Bilgisayar | İşlemci, ekran kartı, bellek ve disk bilgisi; hız testleri, disk ve pil sağlığı |
-| Cihazlar: Bağlı Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; Razer, ATK, VXE ve Bluetooth cihazların desteklenen modellerinde şarj düzeyi ve düşük şarj uyarısı |
+| Cihazlar: Bağlı Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; Logitech, Razer, SteelSeries, HyperX, Corsair, ASUS ROG, ATK, Attack Shark, AULA gibi markaların ve Bluetooth cihazların desteklenen modellerinde şarj düzeyi ve düşük şarj uyarısı |
 | Discord durumu | Oynanan oyunu profilde gösterir. Valorant, League of Legends, Roblox ve Minecraft için ayrıntı ekler |
 | Tepsi paneli | Fare, klavye, kulaklık ve kontrolcü şarjları ile gösterge düğmeleri. Pencere kapalıyken yaklaşık 3 MB bellek kullanır |
 
@@ -99,6 +99,7 @@ Kaldırmak için Windows'ta **Ayarlar > Uygulamalar > Yüklü uygulamalar** list
 - Ayarlar, oyun süreleri ve favoriler bilgisayarda, `%APPDATA%\anuvia` klasöründe saklanır.
 - Tuş göstergesi basılan tuşları yalnız ekranda gösterir, kaydetmez.
 - FPS değeri, Windows'un olay kayıtlarından [PresentMon](https://github.com/GameTechDev/PresentMon) ile okunur. Oyunun belleğine ve dosyalarına dokunulmaz.
+- Kablosuz cihazların şarjını okuyan bölüm [BatteryTray](https://github.com/qu1ncky/BatteryTray) projesinden alınmıştır (MIT). Cihazlara yalnız soru sorulur, ayarları değiştirilmez.
 - Anuvia hesap istemez, reklam göstermez ve kullanım istatistiği toplamaz.
 - Steam üzerinde değişiklik yapan özellikler kapalı gelir, açılmadan önce riski anlatılır.
 - Güncelleme dosyası kurulmadan önce SHA-512 özetiyle doğrulanır.
