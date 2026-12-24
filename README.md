@@ -41,6 +41,7 @@ Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve s
 - **Oyun değerleri:** FPS, ping ve paket kaybı. İstenirse %1 düşük FPS, görüntü gecikmesi, işlemci, ekran kartı, bellek ve sıcaklık eklenir.
 - **Tuş göstergesi:** %60'tan %100'e klavye düzenleri ve fare. Basılan tuşlar yanar.
 - **Kontrolcü göstergesi:** Xbox ve PlayStation düzenleri. Tür, takılı kontrolcüye göre seçilir. Başka markaların DirectInput kontrolcüleri de okunur.
+- **Yer ve opaklık:** Tuş ve kontrolcü göstergesi oyun sırasında, fare imleci görünürken sürüklenerek taşınır. Opaklığı ayarlardan seçilir.
 - **Oyuna göre hafıza:** Her oyun kendi göstergesini ve göstergenin yerini hatırlar.
 
 ### Modlar
@@ -52,15 +53,15 @@ Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve s
 
 <img src="tanitim/firsatlar.webp" alt="Fırsatlar sayfası">
 
-Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek listesi tek sayfada bulunur. Fiyatların yanında Merkez Bankası kuruyla hesaplanmış Türk lirası karşılığı yazar. İstek listesindeki bir oyun indirime girince bildirim gelir.
+Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek listesi tek sayfada bulunur. Aynı anda iki mağazada da indirimde olan oyunların fiyatları **Karşılaştırma** bölümünde yan yana gösterilir. Fiyatların yanında Merkez Bankası kuruyla hesaplanmış Türk lirası karşılığı yazar. İstek listesindeki bir oyun indirime girince bildirim gelir.
 
 ### Diğer sayfalar
 
 | Bölüm | İçerik |
 |---|---|
-| Medya | Çalan şarkı, medya tuşları ve her uygulama için ayrı ses düzeyi |
+| Medya | Aynı anda çalan bütün oynatıcılar ve tuşları, ses çıkışı seçimi, her uygulama için ayrı ses düzeyi |
+| Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; Logitech, Razer, SteelSeries, HyperX, Corsair, ASUS ROG, ATK, Attack Shark, AULA gibi markaların ve Bluetooth cihazların desteklenen modellerinde şarj düzeyi ve düşük şarj uyarısı |
 | Cihazlar: Bilgisayar | İşlemci, ekran kartı, bellek ve disk bilgisi; hız testleri, disk ve pil sağlığı |
-| Cihazlar: Bağlı Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; Logitech, Razer, SteelSeries, HyperX, Corsair, ASUS ROG, ATK, Attack Shark, AULA gibi markaların ve Bluetooth cihazların desteklenen modellerinde şarj düzeyi ve düşük şarj uyarısı |
 | Discord durumu | Oynanan oyunu profilde gösterir. Valorant, League of Legends, Roblox ve Minecraft için ayrıntı ekler |
 | Tepsi paneli | Fare, klavye, kulaklık ve kontrolcü şarjları ile gösterge düğmeleri. Pencere kapalıyken yaklaşık 3 MB bellek kullanır |
 
