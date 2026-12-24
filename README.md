@@ -41,6 +41,7 @@ Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve s
 - **Oyun değerleri:** FPS, ping ve paket kaybı. İstenirse %1 düşük FPS, görüntü gecikmesi, işlemci, ekran kartı, bellek ve sıcaklık eklenir.
 - **Tuş göstergesi:** %60'tan %100'e klavye düzenleri ve fare. Basılan tuşlar yanar.
 - **Kontrolcü göstergesi:** Xbox ve PlayStation düzenleri. Tür, takılı kontrolcüye göre seçilir. Başka markaların DirectInput kontrolcüleri de okunur.
+- **Çalan şarkı:** Oyun sırasında şarkı değiştiğinde kapağı, adı ve sanatçısı köşede birkaç saniye görünür.
 - **Yer ve opaklık:** Tuş ve kontrolcü göstergesi oyun sırasında, fare imleci görünürken sürüklenerek taşınır. Opaklığı ayarlardan seçilir.
 - **Oyuna göre hafıza:** Her oyun kendi göstergesini ve göstergenin yerini hatırlar.
 
@@ -59,7 +60,7 @@ Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek lis
 
 | Bölüm | İçerik |
 |---|---|
-| Medya | Aynı anda çalan bütün oynatıcılar ve tuşları, ses çıkışı seçimi, her uygulama için ayrı ses düzeyi |
+| Medya | Aynı anda çalan bütün oynatıcılar ve tuşları, karışık çalma ve tekrar, Spotify çalma listelerini tek tıkla başlatma, ses çıkışı seçimi, her uygulama için ayrı ses düzeyi |
 | Cihazlar | Bağlı klavye, fare, kulaklık ve kontrolcüler; Logitech, Razer, SteelSeries, HyperX, Corsair, ASUS ROG, ATK, Attack Shark, AULA gibi markaların ve Bluetooth cihazların desteklenen modellerinde şarj düzeyi ve düşük şarj uyarısı |
 | Cihazlar: Bilgisayar | İşlemci, ekran kartı, bellek ve disk bilgisi; hız testleri, disk ve pil sağlığı |
 | Discord durumu | Oynanan oyunu profilde gösterir. Valorant, League of Legends, Roblox ve Minecraft için ayrıntı ekler |
