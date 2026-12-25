@@ -32,7 +32,9 @@ Anuvia, Windows için bir oyun başlatıcısıdır. Bilgisayardaki oyunları ve 
 
 Oyunlar, uygulamalar ve başlatıcılar tek sayfada, kapaklarıyla listelenir; seçilen oyunun görseli, logosu, toplam süresi ve ortalama FPS değeri öne çıkar. Mağaza hesaplarında bulunan ama kurulu olmayan oyunlar ayrı bölümde durur. Oyunlar favorilere eklenebilir, gizlenebilir ve aranabilir. Aynı oyun birden fazla mağazada varsa hangisinden açılacağı seçilir.
 
-Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve sıralanır (Alfabetik, Favoriler önce, Son açılanlar, En çok oynananlar). Office, Adobe, Discord ve Spotify gibi programlar da bu listededir. Mağaza başlatıcıları buradan açılır, indirilir ve kaldırılır.
+Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve sıralanır (Alfabetik, Favoriler önce, Son açılanlar, En çok oynananlar, En çok yer kaplayanlar). Son sıralamada her oyunun diskte kapladığı yer ve en son ne zaman oynandığı kapağın altında yazar. Office, Adobe, Discord ve Spotify gibi programlar da bu listededir. Mağaza başlatıcıları buradan açılır, indirilir ve kaldırılır.
+
+**Ne oynasam?** düğmesi, uzun süredir oynanmayanlara öncelik vererek kurulu oyunlardan birini seçer. **Özet** düğmesi, seçilen ayın ya da yılın oyun sürelerini paylaşılabilir tek bir görselde toplar.
 
 ### Oyun içi göstergeler
 
@@ -54,7 +56,7 @@ Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve s
 
 <img src="tanitim/firsatlar.webp" alt="Fırsatlar sayfası">
 
-Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek listesi tek sayfada bulunur. Aynı anda iki mağazada da indirimde olan oyunların fiyatları **Karşılaştırma** bölümünde yan yana gösterilir. Fiyatların yanında Merkez Bankası kuruyla hesaplanmış Türk lirası karşılığı yazar. İstek listesindeki bir oyun indirime girince bildirim gelir.
+Epic Games'in ücretsiz oyunları, Steam ve Epic indirimleri ile Steam istek listesi tek sayfada bulunur. Aynı anda iki mağazada da indirimde olan oyunların fiyatları **Karşılaştırma** bölümünde yan yana gösterilir. Fiyatların yanında Merkez Bankası kuruyla hesaplanmış Türk lirası karşılığı yazar. İstek listesindeki bir oyun indirime girince ve Epic Games yeni bir oyunu ücretsiz verince bildirim gelir.
 
 ### Diğer sayfalar
 
