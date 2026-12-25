@@ -32,9 +32,9 @@ Anuvia, Windows için bir oyun başlatıcısıdır. Bilgisayardaki oyunları ve 
 
 Oyunlar, uygulamalar ve başlatıcılar tek sayfada, kapaklarıyla listelenir; seçilen oyunun görseli, logosu, toplam süresi ve ortalama FPS değeri öne çıkar. Mağaza hesaplarında bulunan ama kurulu olmayan oyunlar ayrı bölümde durur. Oyunlar favorilere eklenebilir, gizlenebilir ve aranabilir. Aynı oyun birden fazla mağazada varsa hangisinden açılacağı seçilir.
 
-Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve sıralanır (Alfabetik, Favoriler önce, Son açılanlar, En çok oynananlar, En çok yer kaplayanlar). Son sıralamada her oyunun diskte kapladığı yer ve en son ne zaman oynandığı kapağın altında yazar. Office, Adobe, Discord ve Spotify gibi programlar da bu listededir. Mağaza başlatıcıları buradan açılır, indirilir ve kaldırılır.
+Liste türe göre süzülür (Hepsi, Oyunlar, Uygulamalar, Başlatıcılar) ve sıralanır (Alfabetik, Favoriler önce, Son açılanlar, En çok oynananlar, En çok yer kaplayanlar). Office, Adobe, Discord ve Spotify gibi programlar da bu listededir. Mağaza başlatıcıları buradan açılır, indirilir ve kaldırılır.
 
-**Ne oynasam?** düğmesi, uzun süredir oynanmayanlara öncelik vererek kurulu oyunlardan birini seçer. **Özet** düğmesi, seçilen ayın ya da yılın oyun sürelerini paylaşılabilir tek bir görselde toplar.
+Disk simgesi, her oyunun kapladığı yeri ve sürücülerdeki boş alanı gösterir ya da gizler. Zar simgesi, uzun süredir oynanmayanlara öncelik vererek kurulu oyunlardan birini seçer. **Özet** düğmesi, seçilen ayın ya da yılın oyun sürelerini paylaşılabilir tek bir görselde toplar.
 
 ### Oyun içi göstergeler
 
