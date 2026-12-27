@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/anubissxd/anuvia?label=s%C3%BCr%C3%BCm&labelColor=141112&color=a31526" alt="Son sürüm">
-  <img src="https://img.shields.io/badge/Windows-11-a31526?labelColor=141112" alt="Windows 11">
-  <img src="https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e-a31526?labelColor=141112" alt="Dil: Türkçe">
+  <img src="tanitim/surum.svg" alt="Son sürüm">
+  <img src="tanitim/windows.svg" alt="Windows 11">
+  <img src="tanitim/dil.svg" alt="Dil: Türkçe">
 </p>
 
 Anuvia, Windows için bir oyun başlatıcısıdır. Bilgisayardaki oyunları ve uygulamaları farklı mağazalardan toplar, tek kütüphanede gösterir ve oradan açar. Oyun sürelerini sayar, oyun içinde performans göstergeleri sunar, mod paketlerini ve mağaza indirimlerini aynı pencerede toplar.
