@@ -24,7 +24,7 @@ Anuvia, Windows için bir oyun başlatıcısıdır. Bilgisayardaki oyunları ve 
 - [Gizlilik ve güvenlik](#gizlilik-ve-güvenlik)
 - [Sık sorulan sorular](#sık-sorulan-sorular)
 - [Kullanım koşulları](#kullanım-koşulları)
-- [Hata bildirimi](#hata-bildirimi)
+- [Hata ve öneri](#hata-ve-öneri)
 
 ## Özellikler
 
@@ -134,9 +134,9 @@ Anuvia ilk açılışta [Kullanım Koşulları](KULLANIM-KOSULLARI.md)'nın kabu
 
 Sürüm notları [Releases](https://github.com/anubissxd/anuvia/releases) sayfasındadır.
 
-## Hata bildirimi
+## Hata ve öneri
 
-Hatalar ve öneriler [Issues](https://github.com/anubissxd/anuvia/issues) sayfasından iletilir. Bildirimde Anuvia'nın sürümü, Windows sürümü ve sorunun hangi adımda çıktığı yazılmalıdır.
+Hatalar uygulamadaki **Ayarlar > Hata bildir**, öneriler **Ayarlar > Öneri gönder** bölümünden gönderilir. Hesap gerekmez, istenirse ekran görüntüsü eklenir. Hata düzelince ya da öneri eklenince Anuvia haber verir. GitHub'daki Issues sayfası kapalıdır.
 
 ---
 
