@@ -36,6 +36,8 @@ Anuvia hesap istemez, reklam göstermez ve kullanım istatistiği toplamaz. Ayar
 
 Program; kapak, fiyat, Atölye ve güncelleme bilgisini almak için ilgili hizmetlere bağlanır. Bu sırada oyun adları ya da numaraları ve Steam istek listesi ile Atölye için kullanıcının Steam numarası o hizmete iletilir. Her internet bağlantısında olduğu gibi hizmet, kullanıcının IP adresini görür. Bu bilgiler geliştiriciye gelmez.
 
+Hata bildirimi ve öneri yalnız kullanıcı “Gönder”e basınca geliştiriciye gider. İçinde kullanıcının yazdıkları, eklediyse görsel ve Discord adı, Anuvia ile Windows sürümü ve rastgele bir cihaz numarası bulunur. Bunlar geliştiricinin sunucusunda ve özel Discord kanalında en çok 6 ay durur. IP adresi kaydedilmez; kötüye kullanımı önlemek için geri çevrilemeyen bir izi iki gün tutulur.
+
 Discord durumu açıksa oynanan oyun Discord’a bildirilir ve kullanıcının profilinde görünür. Bu özellik Ayarlar’dan kapatılabilir.
 
 ## 7. Güncellemeler
@@ -56,4 +58,4 @@ Koşullar önemli ölçüde değişirse program yeni metni gösterir ve yeniden 
 
 Bu sözleşmeye Türk hukuku uygulanır. Kullanıcının, yaşadığı yerdeki tüketici hakem heyetine ve tüketici mahkemesine başvurma hakkı saklıdır.
 
-Sorular ve bildirimler için: github.com/anubissxd/anuvia/issues
+Sorular ve bildirimler için: Ayarlar’daki “Hata bildir” ve “Öneri gönder”
